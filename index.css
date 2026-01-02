@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+/* ---------- HEADER ---------- */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #0f172a;
+  color: white;
+  padding: 15px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+}
+
+header nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+header nav a:hover {
+  color: #14b8a6;
+}
+
+/* ---------- HOME ---------- */
+.home {
+  min-height: 100vh;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 120px 60px;
+  background: linear-gradient(135deg, #7c3aed, #4338ca);
+  color: white;
+}
+
+.home img {
+  width: 260px;
+  border-radius: 50%;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+
+.home h1 span {
+  color: #14b8a6;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 30px;
+  background: #14b8a6;
+  color: #0f172a;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* ---------- SECTIONS ---------- */
+section {
+  padding: 80px 60px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #7c3aed;
+}
+
+/* ---------- ABOUT ---------- */
+#about p {
+  max-width: 900px;
+  margin: auto;
+  line-height: 1.8;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* ---------- EDUCATION ---------- */
+#education p {
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* ---------- SKILLS ---------- */
+#skills li {
+  background: white;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  font-weight: 500;
+  border-left: 6px solid #14b8a6;
+}
+
+/* ---------- CONTACT ---------- */
+#contact {
+  background: #f1f5f9;   /* light grey */
+  color: #0f172a;
+}
+
+#contact h2 {
+  color: #14b8a6;        /* teal heading */
+}
+
+#contact p {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+#contact form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+#contact input,
+#contact textarea {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  font-size: 16px;
+}
+
+#contact input:focus,
+#contact textarea:focus {
+  outline: none;
+  border-color: #14b8a6;
+}
+
+#contact button {
+  background: #14b8a6;
+  color: #0f172a;
+  border: none;
+  padding: 12px;
+  font-size: 18px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#contact button:hover {
+  background: #0d9488;
+  color: white;
+}
